@@ -8,8 +8,8 @@ The work will be done in 3 phases:
 3. add more features
 
 
-| libre ice                        | librew trice             | Goal             |
-| -------------------------------- | ------------------------ | ---------------- | 
+| libre ice                        | librew trice             | Goal                     |
+| -------------------------------- | ------------------------ | ------------------------ | 
 | Full mode, Lite mode             | Mode agnostic            | Mode agnostic (any mode) |
 | Regular and agressive nomination | Agressive                | Regular and agressive ?  |
 | UDP-only                         | UDP and TCP              | UDP and TCP              |
@@ -27,6 +27,6 @@ Features for Phase 3:
 
 * TLS-candidates
 * DTLS-candidates
-
+* decode STUN/TURN URIs (RFC7064, RFC7065)
 
 Please give your input by editing this article or send emails to re-devel.
