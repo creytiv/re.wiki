@@ -8,15 +8,15 @@ The work will be done in 3 phases:
 3. add more features
 
 
-| libre ice                        | librew trice             | Goal                     |
-| -------------------------------- | ------------------------ | ------------------------ | 
-| Full mode, Lite mode             | Mode agnostic            | Mode agnostic (any mode) |
-| Regular and agressive nomination | Agressive                | Regular and agressive ?  |
-| UDP-only                         | UDP and TCP              | UDP and TCP              |
-| Session+Media `struct ice, icem` | Media-only `struct icem` | Media-only               |
-| Gathering in lib                 | Gathering in app         | Gathering in app         |
-| No Trickle                       | Trickle                  | Trickle                  |
-| Sockets bind to 0.0.0.0          | Bind to interface        | ?                        |
+| libre ice                        | librew trice             | Goal                     | Status |
+| -------------------------------- | ------------------------ | ------------------------ | ------ |
+| Full mode, Lite mode             | Mode agnostic            | Mode agnostic (any mode) |        |
+| Regular and agressive nomination | Agressive                | Regular and agressive ?  |        |
+| UDP-only                         | UDP and TCP              | UDP and TCP              |        |
+| Session+Media `struct ice, icem` | Media-only `struct icem` | Media-only               | DONE   |
+| Gathering in lib                 | Gathering in app         | Gathering in app         |        |
+| No Trickle                       | Trickle                  | Trickle                  |        |
+| Sockets bind to 0.0.0.0          | Bind to interface        | ?                        |        |
 
 Target specifications (phase 1):
 
