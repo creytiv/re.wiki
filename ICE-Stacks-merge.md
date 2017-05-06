@@ -11,9 +11,9 @@ The work will be done in 3 phases:
 | libre ice                        | librew trice             | Goal                     | Status |
 | -------------------------------- | ------------------------ | ------------------------ | ------ |
 | Full mode, Lite mode             | Mode agnostic            | Mode agnostic (any mode) |        |
-| Regular and agressive nomination | Agressive                | Regular and agressive ?  |        |
+| Regular and Agressive nomination | Nomination agnostic      | Regular and agressive ?  |        |
 | UDP-only                         | UDP and TCP              | UDP and TCP              |        |
-| Session+Media `struct ice, icem` | Media-only `struct icem` | Media-only               | DONE   |
+| Media-only `struct icem`         | Media-only `struct icem` | Media-only               | DONE   |
 | Gathering in lib                 | Gathering in app         | Gathering in app         |        |
 | No Trickle                       | Trickle                  | Trickle                  |        |
 | Sockets bind to 0.0.0.0          | Bind to interface        | ?                        |        |
