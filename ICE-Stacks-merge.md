@@ -21,7 +21,6 @@ The work will be done in 3 phases:
 | Multiple components              | Multiple components      | ?                        |        |
 | ICE mismatch detection           | -                        | ?                        |        |
 | role conflict resolution         | role conflict resolution | role conflict resolution |        |
-| -------------------------------- | ------------------------ | ------------------------ | ------ |
 
 
 Target specifications (phase 1):
