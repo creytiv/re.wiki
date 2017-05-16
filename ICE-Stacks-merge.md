@@ -17,6 +17,12 @@ The work will be done in 3 phases:
 | Gathering in lib                 | Gathering in app         | Gathering in app         |        |
 | No Trickle                       | Trickle                  | Trickle                  |        |
 | Sockets bind to 0.0.0.0          | Bind to interface        | ?                        |        |
+| Default candidates               | No default candidates    | ?                        |        |
+| Multiple components              | Multiple components      | ?                        |        |
+| ICE mismatch detection           | -                        | ?                        |        |
+| role conflict resolution         | role conflict resolution | role conflict resolution |        |
+| -------------------------------- | ------------------------ | ------------------------ | ------ |
+
 
 Target specifications (phase 1):
 
