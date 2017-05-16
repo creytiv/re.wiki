@@ -23,13 +23,14 @@ The work will be done in 3 phases:
 | role conflict resolution         | role conflict resolution | role conflict resolution |        |
 
 
-Target specifications (phase 1):
+Target specifications (Phase 1):
 
-* RFC 5245 and/or rfc5245bis-08
+* RFC 5245
 * draft-ietf-ice-trickle-07
 
 Features for Phase 3:
 
+* rfc5245bis-08
 * TLS-candidates
 * DTLS-candidates
 * decode STUN/TURN URIs (RFC7064, RFC7065)
