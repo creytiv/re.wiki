@@ -14,7 +14,7 @@ The work will be done in 3 phases:
 | Regular and Agressive nomination | Nomination agnostic      | Regular and agressive ?  |        |
 | UDP-only                         | UDP and TCP              | UDP and TCP              |        |
 | Media-only `struct icem`         | Media-only `struct icem` | Media-only               | DONE   |
-| Gathering in lib                 | Gathering in app         | Gathering in app         |        |
+| Gathering in lib                 | Gathering in app         | Gathering in app         | DONE   |
 | No Trickle                       | Trickle                  | Trickle                  |        |
 | Sockets bind to 0.0.0.0          | Bind to interface        | ?                        |        |
 | Default candidates               | No default candidates    | ?                        |        |
