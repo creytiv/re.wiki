@@ -11,7 +11,7 @@ The work will be done in 3 phases:
 | libre ice                        | librew trice             | Goal                     | Status |
 | -------------------------------- | ------------------------ | ------------------------ | ------ |
 | Full mode, Lite mode             | Mode agnostic            | Mode agnostic (any mode) |        |
-| Regular and Agressive nomination | Nomination agnostic      | Regular and agressive ?  |        |
+| Regular and Agressive nomination | Regular/Aggr. Nomination | Regular/Aggr. Nomination | DONE   |
 | UDP-only                         | UDP and TCP              | UDP and TCP              |        |
 | Media-only `struct icem`         | Media-only `struct icem` | Media-only               | DONE   |
 | Gathering in lib                 | Gathering in app         | Gathering in app         | DONE   |
