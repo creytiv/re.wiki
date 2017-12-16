@@ -1,3 +1,6 @@
 Roadmap and wishlist in random order
 
 * Add support for IO Completion Ports (IOCP) for Windows.
+
+* Add support for multi-homing in the SIP-stack, for multiple addresses
+  of the same address family.
