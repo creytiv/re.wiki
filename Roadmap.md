@@ -4,3 +4,7 @@ Roadmap and wishlist in random order
 
 * Add support for multi-homing in the SIP-stack, for multiple addresses
   of the same address family.
+
+* Run-time configuration of SIP Timers T1
+
+* Add support for SIP UPDATE method.
