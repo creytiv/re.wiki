@@ -1,5 +1,10 @@
 ## Platform build testing
 
+The test consists of compiling libre, librem and the supported applications
+on the selected targets. The test program `retest` must pass all regular tests.
+Valgrind should report zero errors.
+
+
 
 | Platform:             | Compiler:    |   OpenSSL:           |  Notes: |
 | ----------------------| ------------ | -------------------- | ------- |
