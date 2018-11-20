@@ -17,7 +17,7 @@ Valgrind should report zero errors.
 | Fedora 24 x86_64      |  gcc 6.3.1   |    1.0.2k-fips       |
 | iOS SDK 10.1 (arm)    |  clang 8.0   |    none              |
 | MacOSX v10.13 x86_64  |  clang 9.0.0 |    1.0.2o            |
-| Mingw32 (Debian 9)    |  gcc 6.3.0   |    1.1.0h            |
+| Mingw32 (Debian 9)    |  gcc 7.3.0   |    1.1.0j            |
 | OpenBSD 6.2 (amd64)   |  gcc 4.2.1   |    LibreSSL 2.6.3    |
 | OpenWRT 17.01 mips    |              |                      |
 | Raspbian 9.0 ARM      | gcc 6.3.0    |   1.1.0f             |
