@@ -10,3 +10,5 @@ Roadmap and wishlist in random order
 * Add support for SIP UPDATE method.
 
 * Add support for mbedtls (https://github.com/ARMmbed/mbedtls)
+
+* Add support in SIP-stack to configure public IP-address for AWS NAT-traversal
