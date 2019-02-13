@@ -25,4 +25,5 @@ Valgrind should report zero errors.
 | Solaris 11.3 x86      | gcc 4.8.2    |   1.0.1p             |
 | Ubuntu 15.04 x86_64   | gcc 4.9.2    |   1.0.1f             |
 | Ubuntu 16.04 x86_64   | gcc 5.4.0    |   1.0.2g             |
+| Ubuntu 18.04 x86_64   | gcc 7.3.0    |   1.1.0g             |
 
