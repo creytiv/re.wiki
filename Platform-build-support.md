@@ -12,7 +12,7 @@ Valgrind should report zero errors.
 | Arch Linux            |  x86_64 | gcc 7.3.0   |    1.1.0g            |
 | CentOS 7.5            |  x86_64 | gcc 4.8.5   |    1.0.2k-fips       |
 | Debian 8.7            |  i386   | gcc 4.9.2   |    1.0.1t            |
-| Debian 9.3            |  x86_64 | gcc 6.3.0   |    1.1.0f            |
+| Debian 9.8            |  x86_64 | gcc 6.3.0   |    1.1.0j            |
 | Fedora 24             |  x86_64 | gcc 6.3.1   |    1.0.2k-fips       |
 | iOS SDK 10.1          |  arm    | clang 8.0   |    none              |
 | MacOSX v10.12         |  x86_64 | clang 9.0.0 |    1.0.2q            |
