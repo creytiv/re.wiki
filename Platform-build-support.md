@@ -17,8 +17,10 @@ Valgrind should report zero errors.
 | iOS SDK 10.1          |  arm    | clang 8.0   |    none              |
 | MacOSX v10.12         |  x86_64 | clang 9.0.0 |    1.0.2q            |
 | MacOSX v10.13         |  x86_64 | clang 9.0.0 |    1.0.2o            |
+| MacOSX v10.14         |  x86_64 | clang 10.0.0|    1.0.2r            |
 | Mingw32 (Debian 9)    |  win32  | gcc 7.3.0   |    1.1.0j            |
 | OpenBSD 6.2           |  amd64  | gcc 4.2.1   |    LibreSSL 2.6.3    |
+| OpenBSD 6.4           |  amd64  | gcc 4.2.1   |    LibreSSL 2.6.3    |
 | OpenWRT 17.01         |  mips   |             |                      |
 | Raspbian 9.0          |  arm    | gcc 6.3.0    |   1.1.0f             |
 | Ubuntu 15.04          | x86_64  | gcc 4.9.2    |   1.0.1f             |
