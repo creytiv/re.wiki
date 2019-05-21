@@ -12,3 +12,7 @@ Roadmap and wishlist in random order
 * Add support for mbedtls (https://github.com/ARMmbed/mbedtls)
 
 * Add support in SIP-stack to configure public IP-address for AWS NAT-traversal
+
+* Add support for rtcp-fb RTX/TMMBR
+  https://tools.ietf.org/html/rfc4588
+
