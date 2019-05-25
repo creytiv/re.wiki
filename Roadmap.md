@@ -16,3 +16,6 @@ Roadmap and wishlist in random order
 * Add support for rtcp-fb RTX/TMMBR
   https://tools.ietf.org/html/rfc4588
 
+* Make API/ABI independent of compile flags.
+
+
