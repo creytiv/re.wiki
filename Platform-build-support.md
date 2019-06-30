@@ -22,6 +22,6 @@ Valgrind should report zero errors.
 | OpenBSD 6.2           |  amd64  | gcc 4.2.1   |    LibreSSL 2.6.3    |
 | OpenBSD 6.4           |  amd64  | gcc 4.2.1   |    LibreSSL 2.8.2    |
 | OpenWRT 17.01         |  mips   |             |                      |
-| Raspbian 9.0          |  arm    | gcc 6.3.0    |   1.1.0f             |
+| Raspbian 9.0          |  arm    | gcc 6.3.0    |   1.1.0j             |
 | Ubuntu 16.04          | x86_64  | gcc 5.4.0    |   1.0.2g             |
 | Ubuntu 18.04          | x86_64  | gcc 7.3.0    |   1.1.0g             |
