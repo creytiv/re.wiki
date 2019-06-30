@@ -15,7 +15,7 @@ Valgrind should report zero errors.
 | Debian 9              |  x86_64 | gcc 6.3.0   |    1.1.0j            |
 | Fedora 24             |  x86_64 | gcc 6.3.1   |    1.0.2k-fips       |
 | iOS SDK 10.1          |  arm    | clang 8.0   |    none              |
-| MacOSX v10.12         |  x86_64 | clang 9.0.0 |    1.0.2q            |
+| MacOSX v10.12         |  x86_64 | clang 9.0.0 |    1.0.2s            |
 | MacOSX v10.13         |  x86_64 | clang 9.0.0 |    1.0.2o            |
 | MacOSX v10.14         |  x86_64 | clang 10.0.0|    1.1.1b            |
 | Mingw32 (Debian 9)    |  win32  | gcc 7.3.0   |    1.1.0j            |
