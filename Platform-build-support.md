@@ -24,4 +24,4 @@ Valgrind should report zero errors.
 | OpenWRT 17.01         |  mips   |             |                      |
 | Raspbian 9.0          |  arm    | gcc 6.3.0    |   1.1.0j             |
 | Ubuntu 16.04          | x86_64  | gcc 5.4.0    |   1.0.2g             |
-| Ubuntu 18.04          | x86_64  | gcc 7.3.0    |   1.1.0g             |
+| Ubuntu 18.04          | x86_64  | gcc 7.4.0    |   1.1.1              |
