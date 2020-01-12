@@ -20,6 +20,7 @@ Valgrind should report zero errors.
 | MacOSX v10.13         |  x86_64 | clang 9.0.0 |    1.0.2o            |
 | MacOSX v10.14         |  x86_64 | clang 10.0.0|    1.1.1c            |
 | Mingw32 (Debian 9)    |  win32  | gcc 7.3.0   |    1.1.0j            |
+| Mingw32 (OSX)         |  win32  | gcc 9.1.0   |    1.1.0l            |
 | OpenBSD 6.2           |  amd64  | gcc 4.2.1   |    LibreSSL 2.6.3    |
 | OpenBSD 6.4           |  amd64  | gcc 4.2.1   |    LibreSSL 2.8.2    |
 | OpenWRT 17.01         |  mips   |             |                      |
