@@ -10,15 +10,15 @@ The work will be done in 3 phases:
 
 | libre ice                        | librew trice             | Goal                     | Status |
 | -------------------------------- | ------------------------ | ------------------------ | ------ |
-| Full mode, Lite mode             | Mode agnostic            | Mode agnostic (any mode) |        |
-| Regular and Agressive nomination | Regular/Aggr. Nomination | Regular/Aggr. Nomination | DONE   |
-| UDP-only                         | UDP and TCP              | UDP and TCP              |        |
+| Full mode, Lite mode             | Mode agnostic            | Full mode                |        |
+| Regular and Agressive nomination | Regular/Aggr. Nomination | Regular Nomination       | -      |
+| UDP-only                         | UDP and TCP              | UDP only                 |        |
 | Media-only `struct icem`         | Media-only `struct icem` | Media-only               | DONE   |
 | Gathering in app                 | Gathering in app         | Gathering in app         | DONE   |
 | No Trickle                       | Trickle                  | Trickle                  |        |
 | Sockets bind to 0.0.0.0          | Bind to interface        | ?                        |        |
 | Default candidates               | No default candidates    | ?                        |        |
-| Multiple components              | Multiple components      | ?                        |        |
+| Multiple components              | Multiple components      | One component (1/RTP)    |        |
 | ICE mismatch detection           | -                        | ?                        |        |
 | role conflict resolution         | role conflict resolution | role conflict resolution |        |
 
@@ -30,9 +30,9 @@ Target specifications (Phase 1):
 
 Features for Phase 3:
 
-* rfc5245bis-08
+* RFC 8445
 * TLS-candidates
 * DTLS-candidates
-* decode STUN/TURN URIs (RFC7064, RFC7065)
+* [Done] decode STUN/TURN URIs (RFC7064, RFC7065)
 
 Please give your input by editing this article or send emails to re-devel.
